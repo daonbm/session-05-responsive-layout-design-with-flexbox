@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Align Self</title>
+    <style>
+        .container {
+            border: 1px solid black;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            align-items: center;
+            height: 500px;
+            gap: 10px;
+        }
+
+        .item {
+            border: 1px solid black;
+            width: 100px;
+            height: 100px;
+        }
+
+        .item-1 {
+            align-self: flex-start;
+        }
+
+        .item-2 {
+            align-self: center;
+        }
+
+        .item-3 {
+            align-self: flex-end;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item-1">Item 1</div>
+        <div class="item item-2">Item 2</div>
+        <div class="item item-3">Item 3</div>
+    </div>
+</body>
+</html>
